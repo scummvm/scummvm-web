@@ -288,7 +288,7 @@
     id: igor
     name: Igor
     alt_name: ''
-    enabled: false
+    enabled: true
 -
     id: illusions
     name: Illusions

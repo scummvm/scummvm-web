@@ -5791,9 +5791,9 @@
 -
     id: 'bolt:carnival'
     support: excellent
-    notes: '- Only Windows/Macintosh version is supported'
+    notes: ''
     since_version: 2026.3.0
-    stable_platforms: 'win,mac'
+    stable_platforms: 'win,mac,cdi'
     unstable_platforms: ''
 -
     id: 'pelrock:pelrock'
@@ -7306,4 +7306,11 @@
     notes: ''
     since_version: DEV
     stable_platforms: dos
+    unstable_platforms: ''
+-
+    id: 'hollywood:runaway'
+    support: good
+    notes: ''
+    since_version: DEV
+    stable_platforms: win
     unstable_platforms: ''

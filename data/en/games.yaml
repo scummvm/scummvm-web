@@ -9254,6 +9254,20 @@
     wikipedia_page: Hollywood_Monsters_(video_game)
     series_id: ''
 -
+    id: 'hollywood:runaway'
+    name: 'Runaway: A Road Adventure'
+    engine_id: hollywood
+    company_id: pendulo
+    year: '2001'
+    moby_id: '5453'
+    steam_id: '7210'
+    gog_id: runaway_a_road_adventure
+    zoom_id: ''
+    additional_stores: ''
+    datafiles: 'Runaway:_A_Road_Adventure'
+    wikipedia_page: 'Runaway:_A_Road_Adventure'
+    series_id: ''
+-
     id: 'hopkins:hopkins'
     name: 'Hopkins FBI'
     engine_id: hopkins
