@@ -15,14 +15,14 @@
     "smarty/smarty": "^5.9",
     "ezyang/htmlpurifier": "^4.19",
     "altorouter/altorouter": "^2.0",
-    "matomo/device-detector": "^6.5",
+    "matomo/device-detector": "^6.6",
     "spatie/yaml-front-matter": "^2.1",
     "erusev/parsedown": "^1.8",
     "phpfastcache/phpfastcache": "^9.3",
-    "league/csv": "^9.29",
+    "league/csv": "^9.31",
     "symfony/yaml": "^7.4",
     "predis/predis": "^3.8",
-    "guzzlehttp/guzzle": "^8.6",
+    "guzzlehttp/guzzle": "^8.8",
     "propel/propel": "^2.0"
   },
   "config": {
