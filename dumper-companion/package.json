@@ -9,17 +9,17 @@
   "dependencies": {
     "@types/punycode": "^2.1.4",
     "@zip.js/zip.js": "^2.25.1",
-    "preact": "^11.2.0",
+    "preact": "^11.3.0",
     "punycode": "^2.3.1",
     "ts-loader": "^9.6.2",
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.3"
   },
   "devDependencies": {
-    "@eslint-react/eslint-plugin": "^5.30.8",
+    "@eslint-react/eslint-plugin": "^5.30.9",
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^6.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.15.0",
     "typescript-eslint": "^8.75.0"
