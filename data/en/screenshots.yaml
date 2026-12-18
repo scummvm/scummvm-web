@@ -1614,6 +1614,36 @@
     language: es
     variant_id: '1'
 -
+    id: 'hollywood:runaway'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'hollywood:runaway'
+    variant: ''
+    platform_id: win
+    language: es
+    variant_id: '1'
+-
+    id: 'hollywood:runaway'
+    variant: ''
+    platform_id: win
+    language: it
+    variant_id: '1'
+-
+    id: 'hollywood:runaway'
+    variant: ''
+    platform_id: win
+    language: fr
+    variant_id: '1'
+-
+    id: 'hollywood:runaway'
+    variant: ''
+    platform_id: win
+    language: nl
+    variant_id: '1'
+-
     id: 'hopkins:hopkins'
     variant: ''
     platform_id: linux
