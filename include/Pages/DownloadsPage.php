@@ -18,6 +18,7 @@ class DownloadsPage extends Controller
     /* Display the index page. */
     public function index(): void
     {
+        header('Vary: Sec-CH-UA-Platform, User-Agent');
         $downloads = $this->downloadsModel->getAllDownloads();
         $recommendedDownload = $this->downloadsModel->getRecommendedDownload();
         $this->renderPage(

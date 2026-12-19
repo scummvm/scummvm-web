@@ -4,6 +4,7 @@ namespace ScummVM\Models;
 
 use ScummVM\FileUtils;
 use ScummVM\Objects\DownloadsSection;
+use DeviceDetector\ClientHints;
 use DeviceDetector\Parser\OperatingSystem as OsParser;
 use ScummVM\OrmObjects\DownloadQuery;
 
@@ -112,8 +113,7 @@ class DownloadsModel extends BasicModel
             return null;
         }
 
-        $osParser = new OsParser();
-        $osParser->setUserAgent($_SERVER['HTTP_USER_AGENT']);
+        $osParser = new OsParser($_SERVER['HTTP_USER_AGENT'], ClientHints::factory($_SERVER));
         $os = $osParser->parse();
         // Should never happen: the DeviceDetector signature seems wrong
         assert($os !== null);
