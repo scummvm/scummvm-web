@@ -118,9 +118,11 @@ class DownloadsModel extends BasicModel
         // Should never happen: the DeviceDetector signature seems wrong
         assert($os !== null);
 
+        $osName = $os['name'] ?? '';
+
         $downloads = DownloadQuery::create()
             ->setIgnoreCase(true)
-            ->findByUserAgent($os['name']);
+            ->findByUserAgent($osName);
 
         // If we found a user agent for this platform, then generate a download link
         if (!empty($downloads) && ($downloads[0] !== null)) {
@@ -140,7 +142,7 @@ class DownloadsModel extends BasicModel
                 }
             }
 
-            if ($os['name'] === 'Ubuntu') {
+            if ($osName === 'Ubuntu') {
                 $extra_text = '(snap install scummvm)';
             }
 
