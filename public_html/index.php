@@ -94,7 +94,7 @@ if (!array_key_exists($lang, $available_languages)) {
 date_default_timezone_set("UTC");
 
 // set_include_path(get_include_path() . PATH_SEPARATOR . DIR_INCLUDE);
-error_reporting(E_ALL ^ E_NOTICE);  // disable notices
+error_reporting(E_ALL & ~E_NOTICE);  // disable notices
 
 if (!is_writeable(SMARTY_DIR_COMPILE)) {
     print "Smarty compile dir (" . SMARTY_DIR_COMPILE . ") isn't writeable!<br>\n";
