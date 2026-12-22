@@ -10864,6 +10864,48 @@
     wikipedia_page: 'Nancy_Drew:_The_Creature_of_Kapu_Cave'
     series_id: nancy
 -
+    id: 'nancy:nancy16'
+    name: 'Nancy Drew: The White Wolf of Icicle Creek'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2007'
+    moby_id: '29099'
+    steam_id: '31930'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-the-white-wolf-of-icicle-creek/)"
+    datafiles: 'Nancy_Drew:_The_White_Wolf_of_Icicle_Creek'
+    wikipedia_page: 'Nancy_Drew:_The_White_Wolf_of_Icicle_Creek'
+    series_id: nancy
+-
+    id: 'nancy:nancy17'
+    name: 'Nancy Drew: Legend of the Crystal Skull'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2007'
+    moby_id: '31105'
+    steam_id: '31860'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-legend-of-the-crystal-skull/)"
+    datafiles: 'Nancy_Drew:_Legend_of_the_Crystal_Skull'
+    wikipedia_page: 'Nancy_Drew:_Legend_of_the_Crystal_Skull'
+    series_id: nancy
+-
+    id: 'nancy:nancy18'
+    name: 'Nancy Drew: The Phantom of Venice'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2008'
+    moby_id: '35278'
+    steam_id: '31920'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-the-phantom-of-venice/)"
+    datafiles: 'Nancy_Drew:_The_Phantom_of_Venice'
+    wikipedia_page: 'Nancy_Drew:_The_Phantom_of_Venice'
+    series_id: nancy
+-
     id: 'nancy:vampirediaries'
     name: 'The Vampire Diaries'
     engine_id: nancy
