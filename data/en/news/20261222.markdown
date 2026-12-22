@@ -1,0 +1,21 @@
+---
+title: "A Wolf, a Skull and a Phantom"
+author: bluegr
+date: 1797901201
+---
+
+![Nancy18 screenshot](https://www.scummvm.org/data/screenshots/nancy/nancy18/nancy18_win_en_1_4.jpg)
+
+Bundle up and grab your flashlight, because Nancy is on the move again! We are pleased to announce that ScummVM now supports three more titles from the _Nancy Drew_ adventure game series, taking the famous detective from a snowy lodge in the Canadian Rockies to the haunted streets of New Orleans and the canals of Venice.
+
+In _Nancy Drew: The White Wolf of Icicle Creek_, Nancy is called to Icicle Creek Lodge in Alberta, Canada, where a string of suspicious accidents is driving the guests away. Every time something goes wrong, a white wolf is seen nearby, only to vanish before anyone can catch it. Going undercover as the lodge's new cook and maid, Nancy must find the culprit before the lodge's reputation is ruined for good.
+
+In _Nancy Drew: Legend of the Crystal Skull_, Nancy and her best friend Bess travel to New Orleans to check on Henry Bolet, whose Great Uncle Bruno has recently passed away. Soon after she arrives, Nancy is knocked out by someone in a skeleton costume, and the "Whisperer", a crystal skull from Bruno's collection, is missing from the Bolet manor. For the first time, players take control of both Nancy and Bess to crack the case.
+
+In _Nancy Drew: The Phantom of Venice_, the Italian police ask Nancy to help catch a masked and caped art thief, nicknamed "The Phantom" by the press, who has been stealing priceless works from the city and leaving barely a trace. Nancy goes undercover to spy on a crime ring whose members use the characters of the commedia dell'arte as code names.
+
+These three games mark a big change for the series under the hood: from _The White Wolf of Icicle Creek_ on, HeR Interactive rebuilt the games' interface from the ground up, which took a lot of new work in ScummVM's _Nancy Drew_ engine.
+
+As usual, you will need the original game data files to play these games. The games are available for purchase through HeR Interactive's website or Steam. To play them with ScummVM, you will need a [daily development build](https://www.scummvm.org/downloads/#daily). If you encounter any issues, please submit a bug report to our [issue tracker](https://bugs.scummvm.org/), following our [bug submission guidelines](https://www.scummvm.org/faq/#question.report-bugs).
+
+The case files are open, and the clues are waiting. Happy investigating!
