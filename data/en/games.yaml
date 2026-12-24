@@ -10934,6 +10934,146 @@
     wikipedia_page: 'Nancy_Drew:_The_Phantom_of_Venice'
     series_id: nancy
 -
+    id: 'nancy:nancy19'
+    name: 'Nancy Drew: The Haunting of Castle Malloy'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2008'
+    moby_id: '37290'
+    steam_id: '31910'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-the-haunting-of-castle-malloy/)"
+    datafiles: 'Nancy_Drew:_The_Haunting_of_Castle_Malloy'
+    wikipedia_page: 'Nancy_Drew:_The_Haunting_of_Castle_Malloy'
+    series_id: nancy
+-
+    id: 'nancy:nancy20'
+    name: 'Nancy Drew: Ransom of the Seven Ships'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2009'
+    moby_id: '42006'
+    steam_id: ''
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: ''
+    datafiles: 'Nancy_Drew:_Ransom_of_the_Seven_Ships'
+    wikipedia_page: 'Nancy_Drew:_Ransom_of_the_Seven_Ships'
+    series_id: nancy
+-
+    id: 'nancy:nancy21'
+    name: 'Nancy Drew: Warnings at Waverly Academy'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2009'
+    moby_id: '45381'
+    steam_id: '43600'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-warnings-at-waverly-academy/)"
+    datafiles: 'Nancy_Drew:_Warnings_at_Waverly_Academy'
+    wikipedia_page: 'Nancy_Drew:_Warnings_at_Waverly_Academy'
+    series_id: nancy
+-
+    id: 'nancy:nancy22'
+    name: 'Nancy Drew: Trail of the Twister'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2010'
+    moby_id: '47402'
+    steam_id: '42230'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-trail-of-the-twister/)"
+    datafiles: 'Nancy_Drew:_Trail_of_the_Twister'
+    wikipedia_page: 'Nancy_Drew:_Trail_of_the_Twister'
+    series_id: nancy
+-
+    id: 'nancy:nancy23'
+    name: "Nancy Drew: Shadow at the Water's Edge"
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2010'
+    moby_id: '49300'
+    steam_id: '200080'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-shadow-at-the-waters-edge/)"
+    datafiles: 'Nancy_Drew:_Shadow_at_the_Water%27s_Edge'
+    wikipedia_page: 'Nancy_Drew:_Shadow_at_the_Water%27s_Edge'
+    series_id: nancy
+-
+    id: 'nancy:nancy24'
+    name: 'Nancy Drew: The Captive Curse'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2011'
+    moby_id: '52427'
+    steam_id: '42220'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-the-captive-curse/)"
+    datafiles: 'Nancy_Drew:_The_Captive_Curse'
+    wikipedia_page: 'Nancy_Drew:_The_Captive_Curse'
+    series_id: nancy
+-
+    id: 'nancy:nancy25'
+    name: 'Nancy Drew: Alibi in Ashes'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2011'
+    moby_id: '56209'
+    steam_id: '202670'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-alibi-in-ashes/)"
+    datafiles: 'Nancy_Drew:_Alibi_in_Ashes'
+    wikipedia_page: 'Nancy_Drew:_Alibi_in_Ashes'
+    series_id: nancy
+-
+    id: 'nancy:nancy1new'
+    name: 'Nancy Drew: Secrets Can Kill Remastered'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2010'
+    moby_id: '49293'
+    steam_id: '42210'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-secrets-can-kill-remastered/)"
+    datafiles: 'Nancy_Drew:_Secrets_Can_Kill_Remastered'
+    wikipedia_page: 'Nancy_Drew:_Secrets_Can_Kill_Remastered'
+    series_id: nancy
+-
+    id: 'nancy:nancydossier1'
+    name: 'Nancy Drew Dossier: Lights, Camera, Curses!'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2008'
+    moby_id: '37811'
+    steam_id: '31870'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-dossier-lights-camera-curses/)"
+    datafiles: 'Nancy_Drew_Dossier:_Lights,_Camera,_Curses!'
+    wikipedia_page: 'Nancy_Drew_Dossier:_Lights,_Camera,_Curses'
+    series_id: nancy
+-
+    id: 'nancy:nancydossier2'
+    name: 'Nancy Drew Dossier: Resorting to Danger'
+    engine_id: nancy
+    company_id: herinteractive
+    year: '2009'
+    moby_id: '42470'
+    steam_id: '42200'
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: "- [Developer's Website](https://www.herinteractive.com/shop-games/nancy-drew-dossier-resorting-to-danger/)"
+    datafiles: 'Nancy_Drew_Dossier:_Resorting_to_Danger'
+    wikipedia_page: 'Nancy_Drew_Dossier:_Resorting_to_Danger'
+    series_id: nancy
+-
     id: 'nancy:vampirediaries'
     name: 'The Vampire Diaries'
     engine_id: nancy
