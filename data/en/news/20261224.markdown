@@ -1,0 +1,26 @@
+---
+title: "A Very Nancy Drew Christmas"
+author: bluegr
+date: 1798114179
+---
+
+![Nancy25 screenshot](https://www.scummvm.org/data/screenshots/nancy/nancy25/nancy25_win_en_1_1.jpg)
+
+Hang up your stocking and put the kettle on, because Santa has left ten more cases under the tree this year! We are pleased to announce that ScummVM now supports seven more _Nancy Drew_ adventures, the remastered edition of the very first one, and both _Nancy Drew Dossier_ games. That's plenty of mysteries to keep you busy over the holidays:
+
+- _The Haunting of Castle Malloy_: the groom goes missing just before a wedding at an Irish castle.
+- _Ransom of the Seven Ships_: Bess is kidnapped in the Bahamas, and George joins in as a second playable character.
+- _Warnings at Waverly Academy_: someone sends threatening notes to the best students of a girls' boarding school.
+- _Trail of the Twister_: a team of storm chasers in Oklahoma keeps having its equipment fail.
+- _Secrets Can Kill Remastered_: Nancy's very first case, a murder at a Florida high school, remade with new 3D characters and a new ending.
+- _Shadow at the Water's Edge_: a ghost scares the guests away from a traditional inn in Kyoto, Japan.
+- _The Captive Curse_: a legendary monster is said to haunt a castle in Bavaria, Germany.
+- _Alibi in Ashes_: Nancy is arrested for arson in her hometown, and for the first time you can switch between Nancy, Ned, Bess and George to clear her name.
+
+The two Dossier games, _Lights, Camera, Curses!_ and _Resorting to Danger!_, are something different. Instead of full adventures, they are shorter, casual games with hidden object scenes and puzzles, set on a cursed film set and at a luxury spa.
+
+There is also a big change under the hood. Starting with _The Haunting of Castle Malloy_, HeR Interactive moved the logic of the games into scripts written in Lua, so ScummVM's _Nancy Drew_ engine now runs these scripts as well.
+
+As usual, you will need the original game data files to play these games. The games are available for purchase through HeR Interactive's website or Steam. To play them with ScummVM, you will need a [daily development build](https://www.scummvm.org/downloads/#daily). If you encounter any issues, please submit a bug report to our [issue tracker](https://bugs.scummvm.org/), following our [bug submission guidelines](https://www.scummvm.org/faq/#question.report-bugs).
+
+From all of us at the ScummVM team, merry Christmas, happy holidays, and happy investigating!
