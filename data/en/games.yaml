@@ -9212,6 +9212,20 @@
     wikipedia_page: 'Hercules_(franchise)#Hades_Challenge'
     series_id: ''
 -
+    id: 'harold:bcb'
+    name: 'J.B. Harold: Blue Chicago Blues'
+    engine_id: harold
+    company_id: riverhill
+    year: '1994'
+    moby_id: '42958'
+    steam_id: ''
+    gog_id: ''
+    zoom_id: ''
+    additional_stores: ''
+    datafiles: 'J.B._Harold:_Blue_Chicago_Blues'
+    wikipedia_page: ''
+    series_id: harold
+-
     id: 'harvester:harvester'
     name: Harvester
     engine_id: harvester
@@ -10008,6 +10022,20 @@
     additional_stores: ''
     datafiles: 'Might_and_Magic_Book_One:_The_Secret_of_the_Inner_Sanctum'
     wikipedia_page: Might_and_Magic_Book_One%3A_The_Secret_of_the_Inner_Sanctum
+    series_id: mm
+-
+    id: 'mm:mm2'
+    name: 'Might and Magic: Book Two - Gates to Another World'
+    engine_id: mm
+    company_id: nwc
+    year: '1988'
+    moby_id: '1620'
+    steam_id: ''
+    gog_id: might_and_magic_6_limited_edition
+    zoom_id: ''
+    additional_stores: ''
+    datafiles: 'Might_and_Magic_II:_Gates_to_Another_World'
+    wikipedia_page: 'Might_and_Magic_II:_Gates_to_Another_World'
     series_id: mm
 -
     id: 'mm:cloudsofxeen'

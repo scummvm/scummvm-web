@@ -245,6 +245,11 @@
     alt_name: ''
     enabled: true
 -
+    id: harold
+    name: 'J.B. Harold'
+    alt_name: ''
+    enabled: false
+-
     id: harvester
     name: Harvester
     alt_name: ''

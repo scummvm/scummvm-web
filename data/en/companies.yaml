@@ -1448,6 +1448,10 @@
     name: 'Riki Computer Games'
     alt_name: ''
 -
+    id: riverhill
+    name: 'Riverhill Soft'
+    alt_name: ''
+-
     id: rocketscience
     name: 'Rocket Science Games'
     alt_name: ''

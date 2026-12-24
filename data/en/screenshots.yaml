@@ -1596,6 +1596,18 @@
     language: en
     variant_id: '1'
 -
+    id: 'harold:bcb'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'harold:bcb'
+    variant: ''
+    platform_id: win
+    language: ja
+    variant_id: '1'
+-
     id: 'harvester:harvester'
     variant: ''
     platform_id: dos
