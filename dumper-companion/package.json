@@ -12,7 +12,7 @@
     "preact": "^11.3.0",
     "punycode": "^2.3.1",
     "ts-loader": "^9.6.2",
-    "webpack": "^5.114.1",
+    "webpack": "^5.114.2",
     "webpack-cli": "^7.3.3"
   },
   "devDependencies": {
