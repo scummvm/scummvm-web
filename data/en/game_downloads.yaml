@@ -650,3 +650,10 @@
     url: Wetlands/Wetlands_Subtitles.zip
     name: 'Subtitles (English, Spanish)'
     notes: 'Requires ScummVM 2026.1.0'
+-
+    category: addons
+    game_id: 'harold:bcb'
+    category_icon: bcb
+    url: Harold/bcb-translation-en.dat
+    name: 'English translation'
+    notes: 'Requires ScummVM 2027.1.0'
