@@ -14630,6 +14630,20 @@
     wikipedia_page: Thimbleweed_Park
     series_id: ''
 -
+    id: 'ultima:akalabeth'
+    name: 'Akalabeth: World of Doom'
+    engine_id: ultima
+    company_id: origin
+    year: '1979'
+    moby_id: '1256'
+    steam_id: ''
+    gog_id: akalabeth_world_of_doom
+    zoom_id: ''
+    additional_stores: ''
+    datafiles: 'Akalabeth:_World_of_Doom'
+    wikipedia_page: 'Akalabeth:_World_of_Doom'
+    series_id: ultima
+-
     id: 'ultima:martiandreams'
     name: 'Ultima: Worlds of Adventure 2 - Martian Dreams'
     engine_id: ultima
@@ -14721,11 +14735,39 @@
     year: '1981'
     moby_id: '8812'
     steam_id: ''
-    gog_id: ultima_1_2_3
+    gog_id: ultima_1
     zoom_id: ''
     additional_stores: ''
     datafiles: 'Ultima_I:_The_First_Age_of_Darkness'
     wikipedia_page: 'Ultima_I:_The_First_Age_of_Darkness'
+    series_id: ultima
+-
+    id: 'ultima:ultima2'
+    name: 'Ultima II: The Revenge of the Enchantress'
+    engine_id: ultima
+    company_id: origin
+    year: '1982'
+    moby_id: '880'
+    steam_id: '3067490'
+    gog_id: ultima_2
+    zoom_id: ''
+    additional_stores: ''
+    datafiles: 'Ultima_II:_The_Revenge_of_the_Enchantress'
+    wikipedia_page: 'Ultima_II:_The_Revenge_of_the_Enchantress'
+    series_id: ultima
+-
+    id: 'ultima:ultima3'
+    name: 'Ultima III: Exodus'
+    engine_id: ultima
+    company_id: origin
+    year: '1983'
+    moby_id: '878'
+    steam_id: '3067500'
+    gog_id: ultima_3
+    zoom_id: ''
+    additional_stores: ''
+    datafiles: 'Ultima_III:_Exodus'
+    wikipedia_page: 'Ultima_III:_Exodus'
     series_id: ultima
 -
     id: 'ultima:ultima4'
@@ -14734,7 +14776,7 @@
     company_id: origin
     year: '1985'
     moby_id: '884'
-    steam_id: ''
+    steam_id: '3067510'
     gog_id: ultima_4
     zoom_id: ''
     additional_stores: ''
@@ -14748,12 +14790,26 @@
     company_id: origin
     year: '1985'
     moby_id: '884'
-    steam_id: ''
+    steam_id: '3067510'
     gog_id: ultima_4
     zoom_id: ''
     additional_stores: ''
     datafiles: 'Ultima_IV:_Quest_of_the_Avatar'
     wikipedia_page: 'Ultima_IV:_Quest_of_the_Avatar'
+    series_id: ultima
+-
+    id: 'ultima:ultima5'
+    name: 'Ultima V: Warriors of Destiny'
+    engine_id: ultima
+    company_id: origin
+    year: '1988'
+    moby_id: '808'
+    steam_id: '3067520'
+    gog_id: ultima_v
+    zoom_id: ''
+    additional_stores: ''
+    datafiles: 'Ultima_V:_Warriors_of_Destiny'
+    wikipedia_page: 'Ultima_V:_Warriors_of_Destiny'
     series_id: ultima
 -
     id: 'ultima:ultima6'

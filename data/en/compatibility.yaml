@@ -16,7 +16,7 @@
 -
     id: 'scumm:indy3'
     support: broken
-    notes: '- The intro freezes on the LucasArts logo - hit escape to proceed - Actors not visible, and an error with walkboxes makes it impossible to walk to anything - Inventory scrolling not implemented, making it impossible to carry more than 4 objects at once  - Missing/Incorrect SCUMM opcodes cause occasional crashes'
+    notes: 'SCREENSHOTS: Add Might and Magic II: Gates to Another World screenshots'
     since_version: 0.1.0
     stable_platforms: dos
     unstable_platforms: 'atarist,mac,fmtowns,amiga'
@@ -7337,14 +7337,14 @@
     unstable_platforms: ''
 -
     id: 'mm:mm2'
-    support: untested
+    support: good
     notes: ''
     since_version: DEV
     stable_platforms: dos
     unstable_platforms: ''
 -
     id: 'harold:bcb'
-    support: untested
+    support: good
     notes: ''
     since_version: DEV
     stable_platforms: 'win,mac'
@@ -7418,4 +7418,39 @@
     notes: ''
     since_version: DEV
     stable_platforms: win
+    unstable_platforms: ''
+-
+    id: 'ultima:akalabeth'
+    support: good
+    notes: ''
+    since_version: DEV
+    stable_platforms: dos
+    unstable_platforms: ''
+-
+    id: 'ultima:ultima1'
+    support: good
+    notes: ''
+    since_version: DEV
+    stable_platforms: dos
+    unstable_platforms: ''
+-
+    id: 'ultima:ultima2'
+    support: good
+    notes: ''
+    since_version: DEV
+    stable_platforms: dos
+    unstable_platforms: ''
+-
+    id: 'ultima:ultima3'
+    support: good
+    notes: ''
+    since_version: DEV
+    stable_platforms: dos
+    unstable_platforms: ''
+-
+    id: 'ultima:ultima5'
+    support: good
+    notes: ''
+    since_version: DEV
+    stable_platforms: dos
     unstable_platforms: ''

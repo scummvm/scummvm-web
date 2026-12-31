@@ -2022,6 +2022,78 @@
     language: en
     variant_id: '1'
 -
+    id: 'mediastation:101dalmatians'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:barbieasrapunzel'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:frogprince'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:herculesasb'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:honeytree'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:janpienkowski'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:lambchop'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:lionking'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:mousecookie'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:notredame'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:pocahontas'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
+    id: 'mediastation:puzzlecastle'
+    variant: ''
+    platform_id: win
+    language: en
+    variant_id: '1'
+-
     id: 'mm:cloudsofxeen'
     variant: ''
     platform_id: dos
@@ -2042,6 +2114,18 @@
 -
     id: 'mm:mm1'
     variant: Enhanced
+    platform_id: dos
+    language: en
+    variant_id: '2'
+-
+    id: 'mm:mm2'
+    variant: EGA
+    platform_id: dos
+    language: en
+    variant_id: '1'
+-
+    id: 'mm:mm2'
+    variant: CGA
     platform_id: dos
     language: en
     variant_id: '2'
