@@ -11,7 +11,7 @@
     "@zip.js/zip.js": "^2.33.0",
     "preact": "^11.3.0",
     "punycode": "^2.3.1",
-    "ts-loader": "^9.6.2",
+    "ts-loader": "^10.0.1",
     "webpack-cli": "^8.0.0"
   },
   "devDependencies": {
