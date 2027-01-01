@@ -1,0 +1,19 @@
+---
+title: "Now thou canst become the one, true Avatar!"
+author: DreamMaster
+date: 1798804800
+---
+An ancient land in peril, needing a brave hero to traverse the land and the stars beyond. Defeat a multitude of evils, and become a beacon for the land as a true Avatar of the Virtues.
+
+The ScummVM Team is proud to announce multiple new games of the acclaimed Ultima series are now ready for testing. This includes:
+* Akalabeth: World of Doom
+* Ultima I: The First Age of Darkness
+* Ultima II: Revenge of the Enchantress
+* Ultima III: Exodus
+* Ultima V: Warriors of Destiny
+
+Note that Ultima IV isn't included in the list above, since it has already been part of ScummVM for some years. These games include engine options for selecting original render modes, as well as the options originally provided by the community upgrade patches. Special thanks go out to the community members who originally implemented these upgrade patches, which help improve the playability of the games. Additionally, it also includes all new enhanced graphics for the underground dungeons. Currently using placeholder AI-generated graphics: I'm hoping in the future some community members with a bit more artistic talent than myself will consider drawing proper graphics to replace them.
+
+As always, help us test the games by grabbing a [daily build](https://scummvm.org/downloads/#daily) as well as the [latest ultima.dat](https://github.com/scummvm/scummvm/raw/refs/heads/master/dists/engine-data/ultima.dat). Read through our [testing guidelines](https://wiki.scummvm.org/index.php/Release_Testing#Testing_Guidelines). And please take some [screenshots](https://wiki.scummvm.org/index.php/Screenshots) along the way.
+
+With Richard Garriott set to reclaim copyright ownership of the Ultima series in 2027, I think it's appropriate that we kick off 2027 with support for the bulk of the remainder of the classic series.
