@@ -4661,3 +4661,33 @@
     platform_id: dos
     language: de
     variant_id: '1'
+-
+    id: 'ultima:akalabeth'
+    variant: ''
+    platform_id: dos
+    language: en
+    variant_id: '1'
+-
+    id: 'ultima:ultima1'
+    variant: ''
+    platform_id: dos
+    language: en
+    variant_id: '1'
+-
+    id: 'ultima:ultima2'
+    variant: ''
+    platform_id: dos
+    language: en
+    variant_id: '1'
+-
+    id: 'ultima:ultima3'
+    variant: ''
+    platform_id: dos
+    language: en
+    variant_id: '1'
+-
+    id: 'ultima:ultima5'
+    variant: ''
+    platform_id: dos
+    language: en
+    variant_id: '1'
