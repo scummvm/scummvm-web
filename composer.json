@@ -21,8 +21,8 @@
     "phpfastcache/phpfastcache": "^9.3",
     "league/csv": "^9.31",
     "symfony/yaml": "^7.4",
-    "predis/predis": "^3.8",
-    "guzzlehttp/guzzle": "^8.8",
+    "predis/predis": "^3.9",
+    "guzzlehttp/guzzle": "^8.9",
     "propel/propel": "^2.0"
   },
   "config": {
