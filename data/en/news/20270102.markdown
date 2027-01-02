@@ -1,0 +1,21 @@
+---
+title: "The Gates to Another World Are Open!"
+author: Scorp
+date: 1798878593
+---
+
+![Might and Magic II: Gates to Another World EGA title screen](https://www.scummvm.org/data/screenshots/mm/mm2/mm2_dos_en_1_1.jpg)
+
+So you've uncovered the secret of the Inner Sanctum. Did you remember to bring your map? On second thought, leave it in Varn. You'll need a fresh sheet of graph paper for this one!
+
+The ScummVM Team is pleased to announce that [_Might and Magic II: Gates to Another World_](https://wiki.scummvm.org/index.php?title=Might_and_Magic_II:_Gates_to_Another_World) is ready for public testing!
+
+Beyond the gates lies the world of Cron. Gather your party, pick up a few rumors at the tavern, and venture into the wilderness. If six adventurers aren't quite enough, you can hire two more to even the odds.
+
+Already have a party of seasoned adventurers from _Might and Magic: Book One_? Bring them along! You can [transfer your characters](https://wiki.scummvm.org/index.php?title=Might_and_Magic_II:_Gates_to_Another_World#Transferring_characters_from_Might_and_Magic_Book_One) from your ScummVM roster in either Classic or Enhanced mode, or from the original DOS roster file.
+
+For this round of testing, ScummVM supports the English DOS version of the game, in both 16-color EGA and 4-color CGA.
+
+To join the adventure, grab a recent [daily development build](https://www.scummvm.org/downloads/#daily) and your copy of the game. Please read our [testing guidelines](https://wiki.scummvm.org/index.php?title=Release_Testing#Testing_Guidelines) and report any bugs on our [issue tracker](https://bugs.scummvm.org/). Include your ScummVM version, graphics mode and steps to reproduce the problem. A saved game from just before things went wrong is especially helpful.
+
+Mind the traps, keep a spare pencil handy, and happy testing!
